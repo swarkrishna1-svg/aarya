@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday in advance, Aarya! 🎉</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #fddb92, #ff9a9e, #fad0c4);
+      color: #fff;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .container {
+      position: relative;
+      z-index: 10;
+      padding: 30px;
+      max-width: 90%;
+    }
+
+    h1 {
+      font-size: clamp(3.2rem, 9vw, 7.5rem);
+      margin: 0 0 20px;
+      text-shadow: 0 0 30px rgba(255,255,255,0.7), 0 0 60px #ff6bcb;
+      color: #fff;
+      animation: glow 2.5s ease-in-out infinite alternate;
+    }
+
+    .name {
+      font-size: clamp(4.5rem, 12vw, 10rem);
+      font-weight: 900;
+      margin: 10px 0 30px;
+      color: #fff200;
+      -webkit-text-stroke: 2px #ff2e63;
+      text-shadow: 4px 4px 0 #c70039,
+                   8px 8px 0 #900c3f,
+                   0 0 40px #ff00aa;
+      transform: rotate(-4deg);
+      animation: wobble 3s infinite;
+    }
+
+    .subtitle {
+      font-size: clamp(1.6rem, 5vw, 2.8rem);
+      margin: 20px 0 40px;
+      opacity: 0.95;
+    }
+
+    .heart {
+      color: #ff3366;
+      font-size: 1.4em;
+      animation: beat 1.2s infinite;
+    }
+
+    .balloons {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 60px;
+      height: 80px;
+      border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+      animation: float 12s infinite linear;
+      opacity: 0.85;
+    }
+
+    .balloon:nth-child(1)  { left: 10%;  background: #ff6b6b; animation-duration: 14s; }
+    .balloon:nth-child(2)  { left: 25%;  background: #4ecdc4; animation-duration: 17s; animation-delay: 2s; }
+    .balloon:nth-child(3)  { left: 40%;  background: #ffe66d; animation-duration: 15s; animation-delay: 4s; }
+    .balloon:nth-child(4)  { left: 60%;  background: #95e1d3; animation-duration: 19s; }
+    .balloon:nth-child(5)  { left: 75%;  background: #f7d794; animation-duration: 13s; animation-delay: 6s; }
+    .balloon:nth-child(6)  { left: 88%;  background: #ff9ff3; animation-duration: 16s; animation-delay: 1s; }
+
+    @keyframes float {
+      0%   { transform: translateY(0) rotate(0deg); opacity: 0.4; }
+      10%  { opacity: 0.9; }
+      100% { transform: translateY(-120vh) rotate(360deg); opacity: 0; }
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 20px #fff, 0 0 40px #ff6bcb, 0 0 60px #ff00aa; }
+      to   { text-shadow: 0 0 40px #fff, 0 0 80px #ff00d9, 0 0 120px #ff00aa; }
+    }
+
+    @keyframes wobble {
+      0%,100% { transform: rotate(-4deg); }
+      50%     { transform: rotate(4deg); }
+    }
+
+    @keyframes beat {
+      0%,100% { transform: scale(1); }
+      50%     { transform: scale(1.3); }
+    }
+
+    @media (max-height: 500px) {
+      .name { font-size: 5rem; }
+      h1 { font-size: 2.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="balloons">
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+    <div class="balloon"></div>
+  </div>
+
+  <div class="container">
+    <h1>Hey cutie!</h1>
+    <div class="name">AARYA</div>
+    <div class="subtitle">
+      Happy Birthday in advanceee 🎂✨<br>
+      May your day be filled with <span class="heart">❤️</span> tons of cake, crazy laughter,<br>
+      surprise gifts and all the things you love the most!
+    </div>
+    <p style="font-size:1.3rem; opacity:0.9;">
+      Your annoying-but-loving brother is already planning something special 😎<br>
+      Get ready… your year is about to become epic!
+    </p>
+  </div>
+
+</body>
+</html>
